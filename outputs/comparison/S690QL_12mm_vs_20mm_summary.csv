@@ -1,0 +1,3 @@
+Specimen_ID,Grade,Thickness_mm,Geometry,d0_mm,w0_mm,t0_mm,L0_mm,A0_mm2,Youngs_Modulus_GPa,Fit_R2,Crosshead_Apparent_Slope_GPa,Offset_Yield_0.2pct_MPa,UTS_MPa,Uniform_Strain_UTS_pct,True_Stress_UTS_MPa,Low_Stress_Tail_Detected,Max_Recorded_Strain_pct,End_of_Record_Plastic_Strain_pct,Absorbed_Energy_Lower_Bound_MJ_m3,Notes
+LP1_S1_L,S690 QL,12,circular,4.0,,,8.0,12.5664,200.62,0.99997,28.07,774.77,836.26,7.03,895.02,False,13.27,12.87,106.56,Measured d0 = 4.00 mm (matches EPFL nominal); recording ends prior to fracture
+LP1_S1_M,S690 QL,20,circular,3.93,,,8.0,12.1304,193.71,0.99999,32.28,758.87,838.73,7.05,897.86,False,13.09,12.67,105.45,Measured d0 = 3.93 mm retained (EPFL precomputed CSV used nominal 4.00 mm); recording ends prior to fracture

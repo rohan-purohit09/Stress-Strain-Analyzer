@@ -1,0 +1,9 @@
+Property,Value,Unit,Notes
+"Young's Modulus (E, Extensometer)",200.62,GPa,Linear fit 15%–45% UTS (R^2 = 0.99997)
+Apparent Elastic Slope (Crosshead),28.07,GPa,Apparent stiffness (machine/grip compliance + L0 = 8 mm)
+0.2% Offset Yield Strength (sigma_y),774.77,MPa,0.2% offset intersection (pre-UTS)
+Ultimate Tensile Strength (UTS),836.26,MPa,Uniform strain = 7.03%
+"True Stress at UTS (sigma_T,UTS)",895.02,MPa,True strain = 0.0679 (valid up to UTS)
+Max Recorded Strain (End of Record),13.27,%,Loaded stress = 799.86 MPa (95.6% UTS; fracture not captured)
+Plastic Strain at End of Record,12.87,%,After elastic recovery (not confirmed fracture %EL)
+Absorbed Energy up to End of Record,106.56,MJ/m^3,Lower-bound toughness (trapezoidal integration)
